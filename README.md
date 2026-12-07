@@ -312,13 +312,13 @@ Potential next steps for the project include:
 - Evaluate recommendation quality with a labelled test dataset and appropriate ranking metrics.
 
 ---
-## Update README on GitHub
+## GitHub
 
 ```bash
 git add README.md
 git commit -m "Update README"
 git push origin main
-
+```
 ## Author
 
 **JobGenie AI – Smart Job Recommendation System**
