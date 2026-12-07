@@ -313,6 +313,18 @@ Potential next steps for the project include:
 
 ---
 
+Updating the README and Pushing to GitHub
+After editing or replacing this README.md in the project root, open the VS Code terminal in the repository folder and run:
+
+git status
+git add README.md
+git commit -m "Update project README documentation"
+git push origin main
+
+These commands stage only README.md, create a commit, and push the commit to the main branch on the configured remote named origin.
+
+If Git reports nothing to commit, there are no new README changes to commit. If git push is rejected because the remote contains newer commits, first review and pull the remote changes before trying again; do not force-push unless you intentionally understand and want to overwrite remote history.
+
 ## Author
 
 **JobGenie AI – Smart Job Recommendation System**
